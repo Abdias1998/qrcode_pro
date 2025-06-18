@@ -11,7 +11,7 @@ async function createLogo() {
       }
     })
     .png()
-    .toFile('logo.png');
+    .toFile('logo.p,g');
     console.log('Nouveau logo de remplacement (logo.png) créé avec succès.');
   } catch (error) {
     console.error('Erreur lors de la création du logo de remplacement:', error);

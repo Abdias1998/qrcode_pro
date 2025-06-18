@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails du Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <img src="logo.png" alt="Logo de l'entreprise" class="logo">
+            <h1>{{name}}</h1>
+        </div>
+        <div class="card-body">
+            <p><strong>Téléphone:</strong> <a href="tel:{{phone}}">{{phone}}</a></p>
+            <p><strong>Email:</strong> <a href="mailto:{{email}}">{{email}}</a></p>
+        </div>
+        <div class="card-footer">
+            <p>Généré par votre application</p>
+        </div>
+    </div>
+</body>
+</html>

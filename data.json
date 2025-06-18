@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Martial Akpo",
+        "phone": "+22912345678",
+        "email": "martial@example.com"
+    },
+    {
+        "id": 2,
+        "name": "Abdias Adinsi",
+        "phone": "+22987654321",
+        "email": "abdias@example.com"
+    }
+]
